@@ -1,4 +1,4 @@
-# Directive Core
+# AI Workflow Architect
 
 > **A framework that upgrades any AI coding assistant into a seasoned systems architect — specialized in building robust, deterministic background workflows.**
 
@@ -24,7 +24,7 @@ Both flavors use the same Protocol contract. You can switch engines without chan
 
 1. **You write a protocol** — a plain-English Markdown file in `protocols/` describing what you want automated. Goal, inputs, outputs, schedule. No code.
 
-2. **You point your AI at the protocol** — Cursor, Windsurf, Claude Code, Antigravity, whatever you use. The AI reads the Directive Core instructions and the engine reference, then takes over.
+2. **You point your AI at the protocol** — Cursor, Windsurf, Claude Code, Antigravity, whatever you use. The AI reads the protocol instructions (`DIRECTIVE_CORE.md`) and the engine reference, then takes over.
 
 3. **The AI does everything else** — picks the right primitives, writes the code with current SDK syntax (no hallucinations because the reference file is loaded), validates, deploys, and reports back.
 
@@ -61,7 +61,7 @@ The Brain doesn't write protocols. The Engine doesn't make architectural decisio
 
 Most AI-built automation looks great in a demo and falls apart in production. The failure modes are predictable: stale SDK syntax, half-built error handling, no retry logic, no idempotency, secrets leaked into the wrong layer.
 
-Directive Core engineers against each of those failure modes by separating concerns — the AI's freedom lives in the Protocol layer; the Brain enforces the rules; the Engine handles infrastructure. The result is workflows that ship the first time and survive the third week.
+This framework engineers against each of those failure modes by separating concerns — the AI's freedom lives in the Protocol layer; the Brain enforces the rules; the Engine handles infrastructure. The result is workflows that ship the first time and survive the third week.
 
 ---
 
